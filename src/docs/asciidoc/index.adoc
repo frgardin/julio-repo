@@ -1,0 +1,31 @@
+= Julio API Documentation
+:doctype: book
+:icons: font
+:source-highlighter: highlightjs
+:toc: left
+:toclevels: 2
+:sectlinks:
+
+== Overview
+
+This document describes the Julio API.
+
+== Create Julio
+
+Creates a new Julio resource.
+
+=== HTTP Request
+
+include::{snippets}/creating-julio/http-request.adoc[]
+
+=== Request Fields
+
+include::{snippets}/creating-julio/request-fields.adoc[]
+
+=== HTTP Response
+
+include::{snippets}/creating-julio/http-response.adoc[]
+
+=== Response Fields
+
+include::{snippets}/creating-julio/response-fields.adoc[]
